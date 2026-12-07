@@ -21,7 +21,7 @@ A free, open source C and C++ ecosystem for learning, teaching and developing.
 
 Klisson is an independent project building a modern programming environment for C and C++. Whether you are writing your first `printf`, teaching a class or working on a multi-file application, the aim is to give you the tools to focus on your code rather than on setting up your environment.
 
-The name? *Klisson*, pronounced "K-Li-SSON", is the Breton name of Clisson, a town near Nantes in western France.
+The name? *Klisson*, pronounced /kli.sɔ̃/ ("K-Li-SSON"), comes from the *calisson* (/ka.li.sɔ̃/), the almond sweet from Aix-en-Provence in the south of France.
 
 ## The Klisson ecosystem
 
