@@ -4,7 +4,7 @@
 
 **Write code. Explore ideas. Build something.**
 
-A free, source-visible C and C++ ecosystem for learning, teaching and developing.
+A free, open source C and C++ ecosystem for learning, teaching and developing.
 
 [Explore the project](https://github.com/CITRON-net/project-info) · [Roadmap](https://github.com/CITRON-net/project-info/blob/main/docs/roadmap.md) · [Contribute](https://github.com/CITRON-net/project-info/blob/main/CONTRIBUTING.md)
 
@@ -60,7 +60,7 @@ Our first priority is a dependable local compiler and browser workspace. From th
 
 ## Source and permissions
 
-Klisson's first-party source is intended to be publicly visible. Free use of the tools is central to the project, but public source does not mean unrestricted redistribution. Please contact the project owner before proposing commercial resale, derivatives or paid extensions. A project-wide licence has not yet been adopted; consult the applicable repository terms and the [source and permissions policy](https://github.com/CITRON-net/project-info/blob/main/docs/source-and-permissions.md).
+Klisson is open source. Platform code is licensed under [AGPL-3.0-or-later](https://github.com/CITRON-net/project-info/blob/main/LICENSES/AGPL-3.0-or-later.txt). Courses, chapter videos and the project handbook use [CC BY-SA 4.0](https://github.com/CITRON-net/project-info/blob/main/LICENSES/CC-BY-SA-4.0.txt). Code examples, and the C23 compatibility files linked into your programs, use [MIT-0](https://github.com/CITRON-net/project-info/blob/main/LICENSES/MIT-0.txt), so they add no conditions to your work. The programs you write are yours. To distribute Klisson, or offer a modified version over a network, without providing its source, ask the project owner for a commercial licence. The licences do not cover the Klisson name or logo. [Licences and permissions](https://github.com/CITRON-net/project-info/blob/main/docs/source-and-permissions.md)
 
 ---
 
