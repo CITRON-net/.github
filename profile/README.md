@@ -6,7 +6,7 @@
 
 A free, open source C and C++ ecosystem for learning, teaching and developing.
 
-[Explore the project](https://github.com/CITRON-net/project-info) · [Roadmap](https://github.com/CITRON-net/project-info/blob/main/docs/roadmap.md) · [Contribute](https://github.com/CITRON-net/project-info/blob/main/CONTRIBUTING.md)
+[Explore the project](https://github.com/Klisson-net/project-info) · [Roadmap](https://github.com/Klisson-net/project-info/blob/main/docs/roadmap.md) · [Contribute](https://github.com/Klisson-net/project-info/blob/main/CONTRIBUTING.md)
 
 </div>
 
@@ -25,11 +25,11 @@ The name? *Klisson*, pronounced "K-Li-SSON", is the Breton name of Clisson, a to
 
 | Project | What we are building |
 | :--- | :--- |
-| **[Klisson Web IDE](https://github.com/CITRON-net/website_ide)** | A modern, browser-based C/C++ workspace with selectable language standards, multi-file projects, local compilation and execution, and portable project files. |
-| **[Klisson Desktop IDE](https://github.com/CITRON-net/ide)** | A native desktop workspace sharing the browser IDE's conventions, with local folders, sandboxed execution and optional trusted native toolchains. |
-| **[Klisson Academy](https://github.com/CITRON-net/website_courses)** | Interactive C/C++ courses, runnable exercises, bilingual videos, projects and a distinctive world to explore as you learn. |
-| **[Klisson Notebooks](https://github.com/CITRON-net/project-info/blob/main/docs/notebooks.md)** | A proposed portable `.ccnb` format combining explanations, independently runnable code cells and their outputs, within the Klisson workspace. |
-| **[Project information](https://github.com/CITRON-net/project-info)** | The public handbook: product vision, architecture, design, curriculum, roadmap and implementation checklist. |
+| **[Klisson Web IDE](https://github.com/Klisson-net/website_ide)** | A modern, browser-based C/C++ workspace with selectable language standards, multi-file projects, local compilation and execution, and portable project files. |
+| **[Klisson Desktop IDE](https://github.com/Klisson-net/ide)** | A native desktop workspace sharing the browser IDE's conventions, with local folders, sandboxed execution and optional trusted native toolchains. |
+| **[Klisson Academy](https://github.com/Klisson-net/website_courses)** | Interactive C/C++ courses, runnable exercises, bilingual videos, projects and a distinctive world to explore as you learn. |
+| **[Klisson Notebooks](https://github.com/Klisson-net/project-info/blob/main/docs/notebooks.md)** | A proposed portable `.ccnb` format combining explanations, independently runnable code cells and their outputs, within the Klisson workspace. |
+| **[Project information](https://github.com/Klisson-net/project-info)** | The public handbook: product vision, architecture, design, curriculum, roadmap and implementation checklist. |
 
 ## Our principles
 
@@ -45,7 +45,7 @@ We want learning to feel like an adventure rather than a list of disconnected ex
 
 The Academy is designed around an original top-down pixel-art world, where chapter regions open into matching isometric areas. Each region brings together short lessons, French and English videos, hands-on programming exercises and increasingly challenging projects. The same learning content is intended to be accessible from the website and the IDE, with a conventional curriculum view available as well.
 
-[Explore the curriculum](https://github.com/CITRON-net/project-info/blob/main/docs/academy/curriculum.md) · [World map concept](https://github.com/CITRON-net/project-info/blob/main/docs/academy/world-map.md) · [Learning companion proposal](https://github.com/CITRON-net/project-info/blob/main/docs/academy/companion.md)
+[Explore the curriculum](https://github.com/Klisson-net/project-info/blob/main/docs/academy/curriculum.md) · [World map concept](https://github.com/Klisson-net/project-info/blob/main/docs/academy/world-map.md) · [Learning companion proposal](https://github.com/Klisson-net/project-info/blob/main/docs/academy/companion.md)
 
 ## Follow the development
 
@@ -53,14 +53,14 @@ Our first priority is a dependable local compiler and browser workspace. From th
 
 | Start here | Find out more |
 | :--- | :--- |
-| Project direction | [Foundation handbook](https://github.com/CITRON-net/project-info) |
-| Engineering | [Technology stack](https://github.com/CITRON-net/project-info/blob/main/docs/technology-stack.md) · [Architecture](https://github.com/CITRON-net/project-info/blob/main/docs/architecture.md) |
-| Progress | [Roadmap](https://github.com/CITRON-net/project-info/blob/main/docs/roadmap.md) · [Detailed TODO list](https://github.com/CITRON-net/project-info/blob/main/TODO.md) |
-| Participate | [Contributor guide](https://github.com/CITRON-net/project-info/blob/main/CONTRIBUTING.md) · [Development workflow](https://github.com/CITRON-net/project-info/blob/main/docs/development-workflow.md) |
+| Project direction | [Foundation handbook](https://github.com/Klisson-net/project-info) |
+| Engineering | [Technology stack](https://github.com/Klisson-net/project-info/blob/main/docs/technology-stack.md) · [Architecture](https://github.com/Klisson-net/project-info/blob/main/docs/architecture.md) |
+| Progress | [Roadmap](https://github.com/Klisson-net/project-info/blob/main/docs/roadmap.md) · [Detailed TODO list](https://github.com/Klisson-net/project-info/blob/main/TODO.md) |
+| Participate | [Contributor guide](https://github.com/Klisson-net/project-info/blob/main/CONTRIBUTING.md) · [Development workflow](https://github.com/Klisson-net/project-info/blob/main/docs/development-workflow.md) |
 
 ## Source and permissions
 
-Klisson is open source. Platform code is licensed under [AGPL-3.0-or-later](https://github.com/CITRON-net/project-info/blob/main/LICENSES/AGPL-3.0-or-later.txt). Courses, chapter videos and the project handbook use [CC BY-SA 4.0](https://github.com/CITRON-net/project-info/blob/main/LICENSES/CC-BY-SA-4.0.txt). Code examples, and the C23 compatibility files linked into your programs, use [MIT-0](https://github.com/CITRON-net/project-info/blob/main/LICENSES/MIT-0.txt), so they add no conditions to your work. The programs you write are yours. To distribute Klisson, or offer a modified version over a network, without providing its source, ask the project owner for a commercial licence. The licences do not cover the Klisson name or logo. [Licences and permissions](https://github.com/CITRON-net/project-info/blob/main/docs/source-and-permissions.md)
+Klisson is open source. Platform code is licensed under [AGPL-3.0-or-later](https://github.com/Klisson-net/project-info/blob/main/LICENSES/AGPL-3.0-or-later.txt). Courses, chapter videos and the project handbook use [CC BY-SA 4.0](https://github.com/Klisson-net/project-info/blob/main/LICENSES/CC-BY-SA-4.0.txt). Code examples, and the C23 compatibility files linked into your programs, use [MIT-0](https://github.com/Klisson-net/project-info/blob/main/LICENSES/MIT-0.txt), so they add no conditions to your work. The programs you write are yours. To distribute Klisson, or offer a modified version over a network, without providing its source, ask the project owner for a commercial licence. The licences do not cover the Klisson name or logo. [Licences and permissions](https://github.com/Klisson-net/project-info/blob/main/docs/source-and-permissions.md)
 
 ---
 
