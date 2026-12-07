@@ -1,6 +1,11 @@
 <div align="center">
 
-# KLISSON
+<h1>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Klisson-net/.github/main/profile/assets/klisson-logo-title-dark.png">
+    <img src="https://raw.githubusercontent.com/Klisson-net/.github/main/profile/assets/klisson-logo-title.png" alt="Klisson" width="480">
+  </picture>
+</h1>
 
 **Write code. Explore ideas. Build something.**
 
