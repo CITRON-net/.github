@@ -1,6 +1,6 @@
 <div align="center">
 
-# CITRON
+# KLISSON
 
 **Write code. Explore ideas. Build something.**
 
@@ -14,21 +14,21 @@ A free, source-visible C and C++ ecosystem for learning, teaching and developing
 
 ## Programming should be accessible to everyone.
 
-Citron is an independent project building a modern programming environment for C and C++. Whether you are writing your first `printf`, teaching a class or working on a multi-file application, the aim is to give you the tools to focus on your code rather than on setting up your environment.
+Klisson is an independent project building a modern programming environment for C and C++. Whether you are writing your first `printf`, teaching a class or working on a multi-file application, the aim is to give you the tools to focus on your code rather than on setting up your environment.
 
-The name? *Citron* is French for lemon — a little nod to vitamin C.
+The name? *Klisson* is the Breton name of Clisson, a town near Nantes in western France.
 
-## The Citron ecosystem
+## The Klisson ecosystem
 
 > [!NOTE]
-> Citron is currently in its foundation and design phase. The experiences below describe what we are building, not features available in a released product.
+> Klisson is currently in its foundation and design phase. The experiences below describe what we are building, not features available in a released product.
 
 | Project | What we are building |
 | :--- | :--- |
-| **[Citron Web IDE](https://github.com/CITRON-net/website_ide)** | A modern, browser-based C/C++ workspace with selectable language standards, multi-file projects, local compilation and execution, and portable project files. |
-| **[Citron Desktop IDE](https://github.com/CITRON-net/ide)** | A native desktop workspace sharing the browser IDE's conventions, with local folders, sandboxed execution and optional trusted native toolchains. |
-| **[Citron Academy](https://github.com/CITRON-net/website_courses)** | Interactive C/C++ courses, runnable exercises, bilingual videos, projects and a distinctive world to explore as you learn. |
-| **[Citron Notebooks](https://github.com/CITRON-net/project-info/blob/main/docs/notebooks.md)** | A proposed portable `.ccnb` format combining explanations, independently runnable code cells and their outputs, within the Citron workspace. |
+| **[Klisson Web IDE](https://github.com/CITRON-net/website_ide)** | A modern, browser-based C/C++ workspace with selectable language standards, multi-file projects, local compilation and execution, and portable project files. |
+| **[Klisson Desktop IDE](https://github.com/CITRON-net/ide)** | A native desktop workspace sharing the browser IDE's conventions, with local folders, sandboxed execution and optional trusted native toolchains. |
+| **[Klisson Academy](https://github.com/CITRON-net/website_courses)** | Interactive C/C++ courses, runnable exercises, bilingual videos, projects and a distinctive world to explore as you learn. |
+| **[Klisson Notebooks](https://github.com/CITRON-net/project-info/blob/main/docs/notebooks.md)** | A proposed portable `.ccnb` format combining explanations, independently runnable code cells and their outputs, within the Klisson workspace. |
 | **[Project information](https://github.com/CITRON-net/project-info)** | The public handbook: product vision, architecture, design, curriculum, roadmap and implementation checklist. |
 
 ## Our principles
@@ -60,13 +60,13 @@ Our first priority is a dependable local compiler and browser workspace. From th
 
 ## Source and permissions
 
-Citron's first-party source is intended to be publicly visible. Free use of the tools is central to the project, but public source does not mean unrestricted redistribution. Please contact the project owner before proposing commercial resale, derivatives or paid extensions. A project-wide licence has not yet been adopted; consult the applicable repository terms and the [source and permissions policy](https://github.com/CITRON-net/project-info/blob/main/docs/source-and-permissions.md).
+Klisson's first-party source is intended to be publicly visible. Free use of the tools is central to the project, but public source does not mean unrestricted redistribution. Please contact the project owner before proposing commercial resale, derivatives or paid extensions. A project-wide licence has not yet been adopted; consult the applicable repository terms and the [source and permissions policy](https://github.com/CITRON-net/project-info/blob/main/docs/source-and-permissions.md).
 
 ---
 
 <div align="center">
 
-**A little more vitamin C for the programming world. 🍋**
+**A little more C for the programming world.**
 
 <sub>Built with care for students, teachers and developers.</sub>
 
