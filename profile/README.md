@@ -26,8 +26,8 @@ The name? *Klisson*, pronounced "K-Li-SSON", is the Breton name of Clisson, a to
 | Project | What we are building |
 | :--- | :--- |
 | **[Klisson Web IDE](https://github.com/Klisson-net/website_ide)** | A modern, browser-based C/C++ workspace with selectable language standards, multi-file projects, local compilation and execution, and portable project files. |
-| **[Klisson Desktop IDE](https://github.com/Klisson-net/ide)** | A native desktop workspace sharing the browser IDE's conventions, with local folders, sandboxed execution and optional trusted native toolchains. |
-| **[Klisson Academy](https://github.com/Klisson-net/website_courses)** | Interactive C/C++ courses, runnable exercises, bilingual videos, projects and a distinctive world to explore as you learn. |
+| **[Klisson Desktop IDE](https://github.com/Klisson-net/desktop-ide)** | A native desktop workspace sharing the browser IDE's conventions, with local folders, sandboxed execution and optional trusted native toolchains. |
+| **Klisson Academy** (planned) | Interactive C/C++ courses, runnable exercises, bilingual videos, projects and a distinctive world to explore as you learn. |
 | **[Klisson Notebooks](https://github.com/Klisson-net/project-info/blob/main/docs/notebooks.md)** | A proposed portable `.ccnb` format combining explanations, independently runnable code cells and their outputs, within the Klisson workspace. |
 | **[Project information](https://github.com/Klisson-net/project-info)** | The public handbook: product vision, architecture, design, curriculum, roadmap and implementation checklist. |
 
